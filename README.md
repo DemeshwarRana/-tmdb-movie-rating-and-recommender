@@ -3,7 +3,6 @@
 End-to-end machine-learning pipeline that **predicts a movie's TMDB rating** (`vote_average`, 0-10) and **recommends similar movies**, built on the TMDB trending-movies dataset. It covers data cleaning, outlier handling, text features (TF-IDF), model comparison, tuning, overfitting diagnostics, a prediction API, tests and a written report.
 
 > **Main file:** [`movie_recommendation_pipeline.ipynb`](movie_recommendation_pipeline.ipynb) - the full walkthrough with a "why" for every step.
-> **Report:** [`report/Movie_Rating_Report.pdf`](report/Movie_Rating_Report.pdf) (10 pages: data problems, TF-IDF, model choice, overfitting checks, recommender, what data would improve it).
 
 ## Results (held-out 20% test set)
 
@@ -74,7 +73,7 @@ curl -X POST localhost:8000/predict -H "Content-Type: application/json" \
 | `recommend.py`, `collab.py` | Content-based and collaborative recommenders |
 | `diagnostics.py`, `significance.py`, `make_report.py` | Overfitting/error analysis, bootstrap significance, PDF report |
 | `test_pipeline.py` | Tests: missing values, bad dates, unseen language, extreme outliers, API |
-| `report/` | PDF report, figures, metrics |
+| `report/` | Figures and metrics (the PDF report is generated locally by `make_report.py`) |
 
 ## Data (not included)
 

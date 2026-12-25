@@ -4,3 +4,4 @@ __pycache__/
 # datasets: not redistributed here (TMDB / MovieLens terms). See README "Data".
 data/
 catalog.csv
+report/*.pdf
