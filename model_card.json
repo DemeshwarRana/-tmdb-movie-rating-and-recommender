@@ -1,0 +1,36 @@
+{
+  "model": "XGBoost",
+  "best_params": {
+    "reg__n_estimators": 400,
+    "reg__min_child_weight": 10,
+    "reg__max_depth": 3,
+    "reg__learning_rate": 0.03
+  },
+  "cv_rmse_all_models": {
+    "Ridge": 0.735289836012174,
+    "RandomForest": 0.7187807105469142,
+    "HistGradBoosting": 0.7188523389227264,
+    "XGBoost": 0.7095378203340689
+  },
+  "test_metrics": {
+    "MAE": 0.5214384958840967,
+    "RMSE": 0.6916883594380411,
+    "R2": 0.3298808247236843,
+    "baseline_RMSE": 0.8449678312242151
+  },
+  "n_rows": 4918,
+  "input_columns": [
+    "title",
+    "original_language",
+    "overview",
+    "popularity",
+    "release_date",
+    "vote_count"
+  ],
+  "trained_at": "2026-12-25T15:16:11",
+  "versions": {
+    "sklearn": "1.8.0",
+    "xgboost": "3.2.0",
+    "pandas": "2.3.3"
+  }
+}

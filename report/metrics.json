@@ -1,0 +1,266 @@
+{
+ "train_vs_test": [
+  {
+   "model": "Ridge (simple)",
+   "train_RMSE": 0.731,
+   "test_RMSE": 0.728,
+   "train_R2": 0.248,
+   "test_R2": 0.258,
+   "gap_RMSE": -0.003
+  },
+  {
+   "model": "XGBoost tuned (ours)",
+   "train_RMSE": 0.613,
+   "test_RMSE": 0.692,
+   "train_R2": 0.471,
+   "test_R2": 0.33,
+   "gap_RMSE": 0.079
+  },
+  {
+   "model": "XGBoost overgrown (depth12, 1500 trees)",
+   "train_RMSE": 0.0,
+   "test_RMSE": 0.714,
+   "train_R2": 1.0,
+   "test_R2": 0.286,
+   "gap_RMSE": 0.714
+  }
+ ],
+ "loss_tuned (ours)": {
+  "final_train": 0.6009702744744496,
+  "final_val": 0.6833168324588593,
+  "best_val": 0.6832341567068726,
+  "best_round": 388,
+  "rounds": 400
+ },
+ "loss_overgrown": {
+  "final_train": 0.00042702668866773,
+  "final_val": 0.6974513021644403,
+  "best_val": 0.6973396219712977,
+  "best_round": 99,
+  "rounds": 1500
+ },
+ "learning_curve": {
+  "sizes": [
+   629,
+   1132,
+   1636,
+   2139,
+   2643,
+   3147
+  ],
+  "train": [
+   0.411,
+   0.493,
+   0.544,
+   0.573,
+   0.584,
+   0.599
+  ],
+  "val": [
+   0.758,
+   0.733,
+   0.721,
+   0.716,
+   0.707,
+   0.707
+  ]
+ },
+ "cv_rmse_folds": [
+  0.709,
+  0.721,
+  0.705,
+  0.731,
+  0.68
+ ],
+ "cv_r2_folds": [
+  0.315,
+  0.285,
+  0.226,
+  0.274,
+  0.344
+ ],
+ "test": {
+  "RMSE": 0.6916883594380411,
+  "MAE": 0.5214384958840967,
+  "R2": 0.3298808247236843
+ },
+ "baseline_RMSE": 0.8449678312242151,
+ "rmse_by_votes": {
+  "10-50": 0.879,
+  "50-200": 0.75,
+  "200-1k": 0.614,
+  "1k-5k": 0.641,
+  "5k+": 0.468
+ },
+ "bias_by_rating": {
+  "<5": -1.835,
+  "5-6": -0.799,
+  "6-7": -0.09,
+  "7-8": 0.468,
+  "8+": 1.006
+ },
+ "importance": {
+  "title": 0.0108,
+  "overview": 0.0334,
+  "release_date": 0.0537,
+  "popularity": 0.0784,
+  "original_language": 0.085,
+  "vote_count": 0.0853
+ },
+ "ablation_rmse": {
+  "all features": 0.692,
+  "without overview text": 0.698,
+  "without release date": 0.728,
+  "without popularity & votes": 0.804,
+  "without language": 0.735
+ },
+ "recommender": {
+  "same_language_top5": 0.567,
+  "random_same_language": 0.494,
+  "rating_corr_with_neighbours": 0.13,
+  "n_checked": 400
+ },
+ "examples": {
+  "The Lion King": [
+   {
+    "title": "The Lion King II: Simba's Pride",
+    "original_language": "en",
+    "release_date": "1998-10-24",
+    "vote_average": 6.936,
+    "vote_count": 4821,
+    "similarity": 0.529,
+    "score": 0.57
+   },
+   {
+    "title": "Mufasa: The Lion King",
+    "original_language": "en",
+    "release_date": "2024-12-18",
+    "vote_average": 7.269,
+    "vote_count": 2855,
+    "similarity": 0.252,
+    "score": 0.37
+   },
+   {
+    "title": "The Tragedy of Macbeth",
+    "original_language": "en",
+    "release_date": "2021-12-05",
+    "vote_average": 6.918,
+    "vote_count": 925,
+    "similarity": 0.158,
+    "score": 0.291
+   },
+   {
+    "title": "The Chronicles of Narnia: Prince Caspian",
+    "original_language": "en",
+    "release_date": "2008-05-15",
+    "vote_average": 6.6,
+    "vote_count": 7050,
+    "similarity": 0.118,
+    "score": 0.253
+   },
+   {
+    "title": "The King",
+    "original_language": "en",
+    "release_date": "2019-10-11",
+    "vote_average": 7.16,
+    "vote_count": 3766,
+    "similarity": 0.099,
+    "score": 0.253
+   }
+  ],
+  "Inception": [
+   {
+    "title": "I Am Frankelda",
+    "original_language": "es",
+    "release_date": "2025-10-23",
+    "vote_average": 7.971,
+    "vote_count": 138,
+    "similarity": 0.12,
+    "score": 0.289
+   },
+   {
+    "title": "New World",
+    "original_language": "ko",
+    "release_date": "2013-02-21",
+    "vote_average": 7.437,
+    "vote_count": 590,
+    "similarity": 0.121,
+    "score": 0.277
+   },
+   {
+    "title": "Once Upon a Time in America",
+    "original_language": "en",
+    "release_date": "1984-05-23",
+    "vote_average": 8.367,
+    "vote_count": 6363,
+    "similarity": 0.086,
+    "score": 0.274
+   },
+   {
+    "title": "Satantango",
+    "original_language": "hu",
+    "release_date": "1994-04-28",
+    "vote_average": 8.0,
+    "vote_count": 333,
+    "similarity": 0.083,
+    "score": 0.262
+   },
+   {
+    "title": "The Death of Robin Hood",
+    "original_language": "en",
+    "release_date": "2026-06-18",
+    "vote_average": 6.6,
+    "vote_count": 675,
+    "similarity": 0.125,
+    "score": 0.259
+   }
+  ],
+  "Dune": [
+   {
+    "title": "Dune: Part Two",
+    "original_language": "en",
+    "release_date": "2024-02-27",
+    "vote_average": 8.147,
+    "vote_count": 9208,
+    "similarity": 0.216,
+    "score": 0.366
+   },
+   {
+    "title": "I Am Frankelda",
+    "original_language": "es",
+    "release_date": "2025-10-23",
+    "vote_average": 7.971,
+    "vote_count": 138,
+    "similarity": 0.093,
+    "score": 0.269
+   },
+   {
+    "title": "Kokuho",
+    "original_language": "ja",
+    "release_date": "2025-06-06",
+    "vote_average": 7.85,
+    "vote_count": 130,
+    "similarity": 0.089,
+    "score": 0.263
+   },
+   {
+    "title": "National Theatre Live: Prima Facie",
+    "original_language": "en",
+    "release_date": "2022-07-21",
+    "vote_average": 8.814,
+    "vote_count": 43,
+    "similarity": 0.043,
+    "score": 0.253
+   },
+   {
+    "title": "The Intouchables",
+    "original_language": "fr",
+    "release_date": "2011-11-02",
+    "vote_average": 8.275,
+    "vote_count": 19179,
+    "similarity": 0.058,
+    "score": 0.25
+   }
+  ]
+ }
+}

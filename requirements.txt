@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy>=2.0
+scikit-learn==1.8.0
+xgboost>=3.0
+joblib>=1.4
+fastapi>=0.110
+uvicorn>=0.30
+pydantic>=2
+# dev: pytest httpx matplotlib seaborn nbconvert

@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+# datasets: not redistributed here (TMDB / MovieLens terms). See README "Data".
+data/
+catalog.csv
